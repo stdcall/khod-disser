@@ -1,0 +1,2 @@
+#!/usr/bin/env bash
+exec bash .github/ci/check-format.sh --staged
